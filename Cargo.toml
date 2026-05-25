@@ -1,0 +1,12 @@
+[package]
+name = "llm-context-budget"
+version = "0.1.0"
+edition = "2021"
+description = "Track and enforce context window budget for LLM conversations"
+license = "MIT"
+repository = "https://github.com/MukundaKatta/llm-context-budget-rs"
+keywords = ["llm", "context", "budget", "tokens", "agent"]
+categories = ["development-tools"]
+exclude = ["target/*", ".github/*", "*.log"]
+
+[dependencies]
